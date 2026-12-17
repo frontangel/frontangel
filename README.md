@@ -14,9 +14,9 @@ A lot of my work is CRM and ERP systems, and getting services to talk to each ot
 
 ## What I work with
 
-**Front end:** TypeScript, Vue 3, Nuxt, Pinia, TanStack Query, Tailwind CSS, some React and Angular
-**Back end:** Node.js, NestJS, PostgreSQL, MongoDB, MySQL, Redis, BullMQ, RabbitMQ, WebSocket
-**Infrastructure:** Docker, GitHub Actions, Nginx, Railway
+- **Front end:** TypeScript, Vue 3, Nuxt, Pinia, TanStack Query, Tailwind CSS, some React and Angular
+- **Back end:** Node.js, NestJS, PostgreSQL, MongoDB, MySQL, Redis, BullMQ, RabbitMQ, WebSocket
+- **Infrastructure:** Docker, GitHub Actions, Nginx, Railway
 
 I use Claude Code every day. I write the specs and project conventions, then review the code it produces.
 
